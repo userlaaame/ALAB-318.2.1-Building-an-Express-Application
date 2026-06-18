@@ -8,3 +8,12 @@ block content
   ul
     each item in features
       li= item
+
+  //- Image served by the express.static middleware (/images -> images folder)
+  img(src="/images/pug_1.gif", alt="A pug", width="300")
+
+  //- Download button: anchor making a GET request to /download,
+  //- which responds with res.download() to save the file.
+  p
+    a(href="/download")
+      button(type="button") Download image
