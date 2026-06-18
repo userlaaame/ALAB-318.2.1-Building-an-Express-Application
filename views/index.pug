@@ -1,0 +1,10 @@
+extends layout
+
+block content
+  //- Customizable portion #2: the heading
+  h1= heading
+  //- Customizable portion #3: a message passed in from the route
+  p= message
+  ul
+    each item in features
+      li= item
